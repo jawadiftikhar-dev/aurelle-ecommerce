@@ -2,7 +2,6 @@
 
 A complete, premium eCommerce frontend for a fictional international design house. No frameworks, no build step, no backend — just carefully structured HTML, CSS and vanilla JavaScript with a full shopping experience.
 
-**Project path:** `E:\OpenCode\Projects\aurelle-ecommerce`  
 **Live site:** <https://jawadiftikhar-dev.github.io/aurelle-ecommerce/>  
 **Repository:** <https://github.com/jawadiftikhar-dev/aurelle-ecommerce>  
 **Built by:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
@@ -14,7 +13,6 @@ A complete, premium eCommerce frontend for a fictional international design hous
 All assets are local and the scripts are classic deferred scripts, so the site also works when opened directly. For the best experience (and correct URL handling), serve it over HTTP:
 
 ```powershell
-cd D:\OpenCode\Projects\aurelle-ecommerce
 python -m http.server 8080
 ```
 
