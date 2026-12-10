@@ -608,7 +608,11 @@
               </div>
             </div>
           </div>
-          <div class="footer-wordmark" aria-hidden="true">Aurelle</div>
+          <div class="footer-signature" aria-hidden="true">
+            <span class="footer-signature-mark">A</span>
+            <span class="footer-signature-rule"></span>
+            <span class="footer-signature-copy">Considered objects &middot; Copenhagen &amp; New York &middot; Since 2016</span>
+          </div>
           <div class="footer-bottom">
             <p>&copy; 2026 Aurelle Objects. All rights reserved.</p>
             <div class="footer-bottom-links">
@@ -913,9 +917,10 @@
         <img class="product-card-img product-card-img--alt" src="${altImg.src}" ${altImg.srcset ? `srcset="${altImg.srcset}" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw"` : ''} alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges">${p.badge ? `<span class="badge ${p.compareAt ? 'badge--sale' : p.tags.includes('new') ? 'badge--new' : ''}">${A.escape(p.badge)}</span>` : ''}${saleBadge}</div>
         <button class="product-card-wish ${saved ? 'is-active' : ''}" type="button" data-wishlist="${p.id}" aria-label="${saved ? 'Remove' : 'Save'} ${A.escape(p.name)} ${saved ? 'from' : 'to'} wishlist" aria-pressed="${saved}">${A.icon('heart')}</button>
+        <button class="product-card-compare ${A.compare.has(p.id) ? 'is-active' : ''}" type="button" data-compare="${p.id}" aria-label="Compare ${A.escape(p.name)}" aria-pressed="${A.compare.has(p.id)}">${A.icon('compare')}</button>
         <div class="product-card-actions">
-          <button class="product-card-action" type="button" data-quickview="${p.id}">${A.icon('eye', 'icon--sm')}<span>Quick view</span></button>
-          <button class="product-card-action product-card-action--add" type="button" data-add-to-cart data-id="${p.id}">${A.icon('bag', 'icon--sm')}<span>Add to bag</span></button>
+          <button class="product-card-action" type="button" data-quickview="${p.id}">${A.icon('eye', 'icon--sm')}<span>View</span></button>
+          <button class="product-card-action product-card-action--add" type="button" data-add-to-cart data-id="${p.id}">${A.icon('bag', 'icon--sm')}<span>Add</span></button>
         </div>
       </div>
       <div class="product-card-body">
@@ -980,7 +985,11 @@
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-pressed', String(active));
     });
-    A.$$('[data-compare]').forEach((btn) => btn.classList.toggle('is-active', A.compare.has(btn.dataset.compare)));
+    A.$$('[data-compare]').forEach((btn) => {
+      const active = A.compare.has(btn.dataset.compare);
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
   };
 
   A.refreshState = () => { refreshCounts(); syncToggles(); A.renderCartDrawer(); };

@@ -3,14 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aurelle · Considered objects for the everyday</title>
-  <meta name="description" content="Aurelle is a premium international shopping destination for considered objects: audio, timepieces, leather goods, home, beauty and accessories.">
-  <meta property="og:title" content="Aurelle · Considered objects for the everyday">
-  <meta property="og:description" content="Premium audio, timepieces, leather goods, home objects, beauty and accessories. Designed in Copenhagen.">
+  <title>Aurelle · Free Premium eCommerce Website Template (HTML, CSS, JS)</title>
+  <meta name="description" content="Download a free, premium eCommerce website template: 25 responsive pages, product filters, cart, checkout, wishlist, compare, account and blog. Built with HTML, CSS and vanilla JavaScript.">
+  <meta name="keywords" content="free ecommerce website, ecommerce template, free ecommerce template, HTML CSS JavaScript ecommerce, online store template, frontend template, GitHub ecommerce project">
+  <meta property="og:title" content="Aurelle · Free Premium eCommerce Website Template">
+  <meta property="og:description" content="25 responsive pages, full shopping flows and a considered design system. Free to download, built with HTML, CSS and vanilla JavaScript.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#f6f1e9">
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"WebSite","name":"Aurelle","url":"https://jawadiftikhar-dev.github.io/aurelle-ecommerce","description":"Considered objects for the everyday.","potentialAction":{"@type":"SearchAction","target":"https://jawadiftikhar-dev.github.io/aurelle-ecommerce/search.html?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Aurelle eCommerce Template","description":"A free, premium eCommerce frontend template built with HTML, CSS and vanilla JavaScript.","codeRepository":"https://github.com/jawadiftikhar-dev/aurelle-ecommerce","programmingLanguage":["HTML","CSS","JavaScript"],"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"author":{"@type":"Person","name":"Jawad Iftikhar","url":"https://www.jawadiftikhar.com"}}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1712'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23f6f1e9' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,6 +71,7 @@
             <a class="icon-btn header-action" href="wishlist.html" aria-label="Wishlist">
               <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg><span class="header-count" data-wishlist-count="" data-count="0">0</span>
             </a>
+            <a class="icon-btn header-action" href="compare.html" aria-label="Compare saved objects"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg><span class="header-count" data-compare-count data-count="0">0</span></a>
             <button class="icon-btn header-action" type="button" data-open-layer="cart" aria-label="Open shopping bag">
               <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span class="header-count" data-cart-count="" data-count="0">0</span>
             </button>
@@ -261,6 +266,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p02-2-360.webp" srcset="assets/img/products/p02-2-360.webp 360w, assets/img/products/p02-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge badge--new">New</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p02" aria-label="Save Rill Portable Speaker to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p02" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p02"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p02"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -282,6 +288,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p03-2-360.webp" srcset="assets/img/products/p03-2-360.webp 360w, assets/img/products/p03-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge badge--new">Limited</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p03" aria-label="Save Lumen Field Camera to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p03" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p03"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p03"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -303,6 +310,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p09-2-360.webp" srcset="assets/img/products/p09-2-360.webp 360w, assets/img/products/p09-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge badge--new">New</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p09" aria-label="Save Ferro Crossbody to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p09" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p09"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p09"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -324,6 +332,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p13-2-360.webp" srcset="assets/img/products/p13-2-360.webp 360w, assets/img/products/p13-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"></div>
         <button class="product-card-wish " type="button" data-wishlist="p13" aria-label="Save Terra Ceramic Vase to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p13" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p13"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p13"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -346,6 +355,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p01-2-360.webp" srcset="assets/img/products/p01-2-360.webp 360w, assets/img/products/p01-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge badge--sale">Bestseller</span><span class="badge badge--sale">Save 19%</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p01" aria-label="Save Sona Studio Headphones to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p01" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p01"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p01"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -367,6 +377,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p05-2-360.webp" srcset="assets/img/products/p05-2-360.webp 360w, assets/img/products/p05-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge ">Editor's pick</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p05" aria-label="Save Mire Automatic 36 to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p05" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p05"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p05"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -388,6 +399,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p08-2-360.webp" srcset="assets/img/products/p08-2-360.webp 360w, assets/img/products/p08-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge ">Bestseller</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p08" aria-label="Save Margot Tote to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p08" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p08"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p08"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -409,6 +421,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p10-2-360.webp" srcset="assets/img/products/p10-2-360.webp 360w, assets/img/products/p10-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"></div>
         <button class="product-card-wish " type="button" data-wishlist="p10" aria-label="Save Fold Card Wallet to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p10" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p10"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p10"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -431,6 +444,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p01-2-360.webp" srcset="assets/img/products/p01-2-360.webp 360w, assets/img/products/p01-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge badge--sale">Bestseller</span><span class="badge badge--sale">Save 19%</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p01" aria-label="Save Sona Studio Headphones to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p01" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p01"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p01"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -452,6 +466,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p02-2-360.webp" srcset="assets/img/products/p02-2-360.webp 360w, assets/img/products/p02-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge badge--new">New</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p02" aria-label="Save Rill Portable Speaker to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p02" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p02"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p02"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -473,6 +488,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p08-2-360.webp" srcset="assets/img/products/p08-2-360.webp 360w, assets/img/products/p08-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"><span class="badge ">Bestseller</span></div>
         <button class="product-card-wish " type="button" data-wishlist="p08" aria-label="Save Margot Tote to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p08" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p08"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p08"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -494,6 +510,7 @@
         <img class="product-card-img product-card-img--alt" src="assets/img/products/p11-2-360.webp" srcset="assets/img/products/p11-2-360.webp 360w, assets/img/products/p11-2.webp 720w" sizes="(max-width: 760px) 46vw, (max-width: 1024px) 30vw, 22vw" alt="" aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">
         <div class="product-card-badges"></div>
         <button class="product-card-wish " type="button" data-wishlist="p11" aria-label="Save Meridian Backpack to wishlist" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-9.8A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.9c0 5.2-7.5 9.8-7.5 9.8Z"></path></svg></button>
+        <button class="product-card-compare" type="button" data-compare="p11" aria-label="Add to comparison" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg></button>
         <div class="product-card-actions">
           <button class="product-card-action" type="button" data-quickview="p11"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg><span>Quick view</span></button>
           <button class="product-card-action product-card-action--add" type="button" data-add-to-cart="" data-id="p11"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"></path><path d="M9 10V7a3 3 0 0 1 6 0v3"></path></svg><span>Add to bag</span></button>
@@ -515,7 +532,7 @@
       <section class="section">
         <div class="container editorial">
           <div class="editorial-visual reveal">
-            <div class="editorial-frame"><img src="assets/img/products/p08-3.webp" alt="Aurelle leather tote, detail" loading="lazy"></div>
+            <div class="editorial-frame"><img src="assets/img/collections/quiet-hours.webp" alt="A quiet living room styled with Aurelle objects" loading="lazy"></div>
             <div class="editorial-stamp"><span><strong>2016</strong>made slowly<br>ever since</span></div>
           </div>
           <div class="editorial-content reveal" data-delay="1">
@@ -638,6 +655,51 @@
           </div>
         </div>
       </section>
+      <section class="section lookbook-section" data-lookbook aria-labelledby="lookbook-title">
+        <div class="container">
+          <div class="section-head">
+            <div><span class="eyebrow">The lookbook</span><h2 class="section-head-title" id="lookbook-title">Three rooms, one <em class="serif italic">feeling.</em></h2></div>
+            <div class="lookbook-nav">
+              <button class="icon-btn icon-btn--bordered" type="button" data-lookbook-prev aria-label="Previous look"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"></path></svg></button>
+              <button class="icon-btn icon-btn--bordered" type="button" data-lookbook-next aria-label="Next look"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></button>
+            </div>
+          </div>
+          <div class="lookbook-track">
+            <article class="lookbook-slide is-active" data-lookbook-slide aria-hidden="false">
+              <div class="lookbook-media"><img src="assets/img/collections/quiet-hours.webp" alt="A quietly styled living room" loading="lazy"></div>
+              <div class="lookbook-caption">
+                <span class="lookbook-index">01 / 03</span>
+                <h3 class="lookbook-title">The quiet hours</h3>
+                <p class="lookbook-text">Warm light, soft texture and ceramics with nothing to prove. A room for the end of the day.</p>
+                <a class="text-btn" href="shop.html?collection=quiet-hours">Shop the look <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+              </div>
+            </article>
+            <article class="lookbook-slide" data-lookbook-slide aria-hidden="true">
+              <div class="lookbook-media"><img src="assets/img/collections/everyday-carry.webp" alt="Leather goods arranged for everyday use" loading="lazy"></div>
+              <div class="lookbook-caption">
+                <span class="lookbook-index">02 / 03</span>
+                <h3 class="lookbook-title">Everyday carry</h3>
+                <p class="lookbook-text">Leather that learns your shape: a tote with room for a day, a wallet that disappears in a pocket.</p>
+                <a class="text-btn" href="shop.html?collection=everyday-carry">Shop the look <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+              </div>
+            </article>
+            <article class="lookbook-slide" data-lookbook-slide aria-hidden="true">
+              <div class="lookbook-media"><img src="assets/img/collections/sound-vision.webp" alt="Audio objects in a considered setting" loading="lazy"></div>
+              <div class="lookbook-caption">
+                <span class="lookbook-index">03 / 03</span>
+                <h3 class="lookbook-title">Sound &amp; vision</h3>
+                <p class="lookbook-text">Instruments for listening and looking, chosen for how they feel in the hand as much as how they perform.</p>
+                <a class="text-btn" href="shop.html?collection=sound-and-vision">Shop the look <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+              </div>
+            </article>
+          </div>
+          <div class="lookbook-dots" role="group" aria-label="Choose a look">
+            <button class="lookbook-dot is-active" type="button" data-lookbook-dot="0" aria-label="Look 1" aria-pressed="true"></button>
+            <button class="lookbook-dot" type="button" data-lookbook-dot="1" aria-label="Look 2" aria-pressed="false"></button>
+            <button class="lookbook-dot" type="button" data-lookbook-dot="2" aria-label="Look 3" aria-pressed="false"></button>
+          </div>
+        </div>
+      </section>
       <section class="section section--tight">
         <div class="container">
           <div class="newsletter-band reveal">
@@ -701,7 +763,8 @@
               <a href="faq.html">FAQ</a>
               <a href="shipping.html">Shipping</a>
               <a href="returns.html">Returns</a>
-              <a href="order-tracking.html">Track an order</a>
+              <a href="compare.html"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"></path></svg> Compare</a>
+            <a href="order-tracking.html">Track an order</a>
               <a href="contact.html">Contact us</a>
             </div>
           </div>
@@ -726,7 +789,11 @@
             <a class="btn btn--ghost btn--sm footer-ghost" href="https://jawadiftikhar-dev.github.io/aurelle-ecommerce/" target="_blank" rel="noopener">Live site &nearr;</a>
           </div>
         </div>
-        <div class="footer-wordmark" aria-hidden="true">Aurelle</div>
+        <div class="footer-signature" aria-hidden="true">
+          <span class="footer-signature-mark">A</span>
+          <span class="footer-signature-rule"></span>
+          <span class="footer-signature-copy">Considered objects &middot; Copenhagen &amp; New York &middot; Since 2016</span>
+        </div>
         <div class="footer-bottom">
           <p>&copy; 2026 Aurelle Objects. All rights reserved.</p>
           <p class="footer-credit">Built by <a href="https://www.jawadiftikhar.com" target="_blank" rel="noopener">Jawad Iftikhar</a></p>

@@ -152,7 +152,7 @@
       <section class="section">
         <div class="container editorial">
           <div class="editorial-visual reveal">
-            <div class="editorial-frame"><img src="${A.productArt(A.product('p08'), 0, 2)}" alt="Aurelle leather tote, detail" loading="lazy"></div>
+            <div class="editorial-frame"><img src="assets/img/collections/quiet-hours.webp" alt="A quiet living room styled with Aurelle objects" loading="lazy"></div>
             <div class="editorial-stamp"><span><strong>2016</strong>made slowly<br>ever since</span></div>
           </div>
           <div class="editorial-content reveal" data-delay="1">
@@ -378,6 +378,25 @@
       quoteDots.forEach((d, i) => { d.classList.toggle('is-active', i === quoteIndex); d.setAttribute('aria-pressed', String(i === quoteIndex)); });
     };
     quoteDots.forEach((d) => d.addEventListener('click', () => showQuote(Number(d.dataset.testimonial))));
+
+    /* Lookbook slider */
+    const lookbook = A.$('[data-lookbook]', host);
+    if (lookbook) {
+      const lookSlides = A.$$('[data-lookbook-slide]', lookbook);
+      const lookDots = A.$$('[data-lookbook-dot]', lookbook);
+      let lookIndex = 0;
+      const showLook = (n) => {
+        lookIndex = (n + lookSlides.length) % lookSlides.length;
+        lookSlides.forEach((s, i) => { s.classList.toggle('is-active', i === lookIndex); s.setAttribute('aria-hidden', String(i !== lookIndex)); });
+        lookDots.forEach((d, i) => { d.classList.toggle('is-active', i === lookIndex); d.setAttribute('aria-pressed', String(i === lookIndex)); });
+      };
+      const prevLook = A.$('[data-lookbook-prev]', lookbook);
+      const nextLook = A.$('[data-lookbook-next]', lookbook);
+      if (prevLook) prevLook.addEventListener('click', () => showLook(lookIndex - 1));
+      if (nextLook) nextLook.addEventListener('click', () => showLook(lookIndex + 1));
+      lookDots.forEach((d) => d.addEventListener('click', () => showLook(Number(d.dataset.lookbookDot))));
+      lookbook.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') showLook(lookIndex - 1); if (e.key === 'ArrowRight') showLook(lookIndex + 1); });
+    }
 
     /* Recently viewed */
     const recentWrap = A.$('[data-recent-section]', host);

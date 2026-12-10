@@ -80,6 +80,20 @@ All state (bag, wishlist, comparison, recently viewed, theme, account, addresses
 
 ---
 
+## Hire the developer
+
+This template is free to use. If you want a fully customized version, premium integrations, a production storefront or an entirely new website, I am available for freelance and contract work.
+
+- Portfolio: <https://www.jawadiftikhar.com>
+- Contact: <https://www.jawadiftikhar.com#contact>
+- Email: <hello@jawadiftikhar.com>
+- WhatsApp: [+92 307 6987496](https://wa.me/923076987496)
+- All projects: <https://www.jawadiftikhar.com/projects>
+
+I can adapt Aurelle to your brand, connect payments, CMS, auth or dashboards, or build something new from scratch.
+
+---
+
 ## Structure
 
 ```
