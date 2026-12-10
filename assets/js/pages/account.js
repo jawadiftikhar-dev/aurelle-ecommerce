@@ -150,14 +150,14 @@
           <form data-address-form novalidate>
             <div class="form-grid">
               <div class="field"><label class="field-label">Label</label><input class="input" name="label" value="${editAddr ? A.escape(editAddr.label) : 'Home'}" placeholder="Home, Studio…"></div>
-              <div class="field"><label class="field-label">Full name</label><input class="input" name="name" value="${editAddr ? A.escape(editAddr.name) : A.escape(u.name)}"><p class="field-error">Name is required.</p></div>
-              <div class="field span-2"><label class="field-label">Address</label><input class="input" name="line1" value="${editAddr ? A.escape(editAddr.line1) : ''}"><p class="field-error">Address is required.</p></div>
-              <div class="field span-2"><label class="field-label">Apartment, suite <span class="muted">(optional)</span></label><input class="input" name="line2" value="${editAddr ? A.escape(editAddr.line2 || '') : ''}"></div>
-              <div class="field"><label class="field-label">City</label><input class="input" name="city" value="${editAddr ? A.escape(editAddr.city) : ''}"><p class="field-error">City is required.</p></div>
-              <div class="field"><label class="field-label">State / region</label><input class="input" name="region" value="${editAddr ? A.escape(editAddr.region) : ''}"><p class="field-error">Region is required.</p></div>
-              <div class="field"><label class="field-label">Postal code</label><input class="input" name="postal" value="${editAddr ? A.escape(editAddr.postal) : ''}"><p class="field-error">Postal code is required.</p></div>
+              <div class="field"><label class="field-label">Full name</label><input class="input" name="name" value="${editAddr ? A.escape(editAddr.name) : A.escape(u.name)}" placeholder="Your full name"><p class="field-error">Name is required.</p></div>
+              <div class="field span-2"><label class="field-label">Address</label><input class="input" name="line1" value="${editAddr ? A.escape(editAddr.line1) : ''}" placeholder="Street address"><p class="field-error">Address is required.</p></div>
+              <div class="field span-2"><label class="field-label">Apartment, suite <span class="muted">(optional)</span></label><input class="input" name="line2" value="${editAddr ? A.escape(editAddr.line2 || '') : ''}" placeholder="Apartment, suite, etc. (optional)"></div>
+              <div class="field"><label class="field-label">City</label><input class="input" name="city" value="${editAddr ? A.escape(editAddr.city) : ''}" placeholder="City"><p class="field-error">City is required.</p></div>
+              <div class="field"><label class="field-label">State / region</label><input class="input" name="region" value="${editAddr ? A.escape(editAddr.region) : ''}" placeholder="State / region"><p class="field-error">Region is required.</p></div>
+              <div class="field"><label class="field-label">Postal code</label><input class="input" name="postal" value="${editAddr ? A.escape(editAddr.postal) : ''}" placeholder="Postal code"><p class="field-error">Postal code is required.</p></div>
               <div class="field"><label class="field-label">Country</label><select class="select" name="country">${['United States', 'Canada', 'United Kingdom', 'Denmark', 'Germany', 'France', 'Japan', 'Australia'].map((c) => `<option ${editAddr && editAddr.country === c ? 'selected' : ''}>${c}</option>`).join('')}</select></div>
-              <div class="field span-2"><label class="field-label">Phone <span class="muted">(optional)</span></label><input class="input" name="phone" value="${editAddr ? A.escape(editAddr.phone || '') : ''}"></div>
+              <div class="field span-2"><label class="field-label">Phone <span class="muted">(optional)</span></label><input class="input" name="phone" value="${editAddr ? A.escape(editAddr.phone || '') : ''}" placeholder="+1 212 555 0148"></div>
             </div>
             <label class="check" style="margin-top:14px"><input type="checkbox" name="default" ${editAddr && editAddr.default ? 'checked' : ''}><span class="check-box">${A.icon('check')}</span> Make this my default address</label>
             <div class="row gap-2" style="margin-top:16px"><button class="btn btn--primary btn--sm" type="submit">Save address</button><button class="btn btn--ghost btn--sm" type="button" data-cancel-address>Cancel</button></div>
@@ -175,9 +175,9 @@
             <h2 class="account-card-title" style="margin-bottom:14px">Profile</h2>
             <form data-profile-form novalidate>
               <div class="settings-grid">
-                <div class="field"><label class="field-label">Full name</label><input class="input" name="name" value="${A.escape(u.name)}"><p class="field-error">Name is required.</p></div>
-                <div class="field"><label class="field-label">Email</label><input class="input" name="email" type="email" value="${A.escape(u.email)}"><p class="field-error">Enter a valid email.</p></div>
-                <div class="field"><label class="field-label">Phone</label><input class="input" name="phone" type="tel" value="${A.escape(A.storage.get('phone', ''))}"></div>
+                <div class="field"><label class="field-label">Full name</label><input class="input" name="name" value="${A.escape(u.name)}" placeholder="Your full name"><p class="field-error">Name is required.</p></div>
+                <div class="field"><label class="field-label">Email</label><input class="input" name="email" type="email" value="${A.escape(u.email)}" placeholder="you@example.com"><p class="field-error">Enter a valid email.</p></div>
+                <div class="field"><label class="field-label">Phone</label><input class="input" name="phone" type="tel" value="${A.escape(A.storage.get('phone', ''))}" placeholder="+1 212 555 0148"></div>
                 <div class="field"><label class="field-label">Date of birth <span class="muted">(optional)</span></label><input class="input" name="birthday" type="date" value="${A.escape(A.storage.get('birthday', ''))}"></div>
               </div>
               <button class="btn btn--primary btn--sm" type="submit" style="margin-top:14px">Save changes</button>
@@ -187,9 +187,9 @@
             <h2 class="account-card-title" style="margin-bottom:14px">Password</h2>
             <form data-password-form novalidate>
               <div class="settings-grid">
-                <div class="field"><label class="field-label">Current password</label><input class="input" name="current" type="password" autocomplete="current-password"><p class="field-error">Enter your current password.</p></div>
-                <div class="field"><label class="field-label">New password</label><input class="input" name="next" type="password" autocomplete="new-password"><p class="field-error">Use at least 8 characters.</p></div>
-                <div class="field"><label class="field-label">Confirm new password</label><input class="input" name="confirm" type="password" autocomplete="new-password"><p class="field-error">Passwords do not match.</p></div>
+                <div class="field"><label class="field-label">Current password</label><input class="input" name="current" type="password" autocomplete="current-password" placeholder="Current password"><p class="field-error">Enter your current password.</p></div>
+                <div class="field"><label class="field-label">New password</label><input class="input" name="next" type="password" autocomplete="new-password" placeholder="New password"><p class="field-error">Use at least 8 characters.</p></div>
+                <div class="field"><label class="field-label">Confirm new password</label><input class="input" name="confirm" type="password" autocomplete="new-password" placeholder="Repeat password"><p class="field-error">Passwords do not match.</p></div>
               </div>
               <button class="btn btn--primary btn--sm" type="submit" style="margin-top:14px">Update password</button>
             </form>

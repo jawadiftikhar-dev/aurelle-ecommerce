@@ -109,7 +109,7 @@
     eye: '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/>',
     'eye-off': '<path d="M3 3l18 18M10.6 6.2A10 10 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3.2 3.8M6.2 6.2A17 17 0 0 0 2 12s3.5 6 10 6a10 10 0 0 0 4.1-.9"/>',
     share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/>',
-    compare: '<path d="M8 3v18M16 3v18M3 7h5M16 7h5M3 17h5M16 17h5"/>',
+    compare: '<path d="M7 7h12M15 3l4 4-4 4M17 17H5M9 13l-4 4 4 4"/>',
     package: '<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/>',
     'credit-card': '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
     sparkles: '<path d="m12 3 1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/>',
@@ -454,8 +454,8 @@
             <button class="icon-btn header-menu" type="button" data-open-layer="mobile" aria-label="Open menu">${A.icon('menu')}</button>
             <nav class="header-nav" aria-label="Primary">
               <button class="nav-link" type="button" data-mega-trigger aria-expanded="false" aria-controls="mega-menu">Shop ${A.icon('chevron-down')}</button>
-              <a class="nav-link" href="shop.html?tag=new">New in</a>
-              <a class="nav-link" href="shop.html?collection=quiet-hours">Collections</a>
+              <a class="nav-link" href="about.html">About</a>
+              <a class="nav-link" href="contact.html">Contact</a>
               <a class="nav-link" href="blog.html">Journal</a>
             </nav>
           </div>
@@ -506,8 +506,14 @@
 
   const markActiveNav = () => {
     const page = A.page();
+    const current = window.location.pathname.split('/').pop() || 'index.html';
     A.$$('.header-nav .nav-link').forEach((link) => {
-      if (link.getAttribute('href') && link.getAttribute('href').indexOf(page) === 0 && page !== 'home') { link.classList.add('is-active'); link.setAttribute('aria-current', 'page'); }
+      const href = link.getAttribute('href');
+      if (!href || href.startsWith('http')) return;
+      if (href.split('?')[0].split('#')[0] === current) {
+        link.classList.add('is-active');
+        link.setAttribute('aria-current', 'page');
+      }
     });
     if (['shop', 'category', 'product', 'search'].includes(page)) {
       const shopBtn = A.$('[data-mega-trigger]');
@@ -607,11 +613,6 @@
                 <a href="terms.html">Terms of service</a>
               </div>
             </div>
-          </div>
-          <div class="footer-signature" aria-hidden="true">
-            <span class="footer-signature-mark">A</span>
-            <span class="footer-signature-rule"></span>
-            <span class="footer-signature-copy">Considered objects &middot; Copenhagen &amp; New York &middot; Since 2016</span>
           </div>
           <div class="footer-bottom">
             <p>&copy; 2026 Aurelle Objects. All rights reserved.</p>
@@ -894,7 +895,7 @@
           ${p.sizes.length ? `<div class="pdp-option"><div class="pdp-option-head"><span class="pdp-option-label">Size</span></div><div class="size-options">${p.sizes.map((s) => `<button class="size-option ${s === qvState.size ? 'is-active' : ''} ${(p.oosSizes || []).includes(s) ? 'is-oos' : ''}" type="button" data-qv-size="${s}">${s}</button>`).join('')}</div></div>` : ''}
           <div class="quickview-actions">
             <div class="qty"><button class="qty-btn" type="button" data-qv-qty="-1" aria-label="Decrease quantity">${A.icon('minus', 'icon--sm')}</button><span class="qty-value">${qvState.qty}</span><button class="qty-btn" type="button" data-qv-qty="1" aria-label="Increase quantity">${A.icon('plus', 'icon--sm')}</button></div>
-            <button class="btn btn--primary" type="button" data-qv-add>Add to bag</button>
+            <button class="btn btn--primary" type="button" data-qv-add>Add</button>
           </div>
           <a class="text-btn" href="product.html?slug=${p.slug}">View full details ${A.icon('arrow-right', 'icon--sm')}</a>
         </div>

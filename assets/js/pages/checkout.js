@@ -76,23 +76,23 @@
                 <form data-step-form="1" novalidate>
                   <div class="form-grid">
                     <div class="field span-2"><label class="field-label" for="co-email">Email</label><input class="input" id="co-email" name="email" type="email" autocomplete="email" value="${user ? A.escape(user.email || '') : ''}" placeholder="you@example.com"><p class="field-error">Enter a valid email address.</p></div>
-                    <div class="field"><label class="field-label" for="co-first">First name</label><input class="input" id="co-first" name="firstName" autocomplete="given-name" value="${A.escape(name[0] || '')}"><p class="field-error">First name is required.</p></div>
-                    <div class="field"><label class="field-label" for="co-last">Last name</label><input class="input" id="co-last" name="lastName" autocomplete="family-name" value="${A.escape(name.slice(1).join(' ') || '')}"><p class="field-error">Last name is required.</p></div>
+                    <div class="field"><label class="field-label" for="co-first">First name</label><input class="input" id="co-first" name="firstName" autocomplete="given-name" value="${A.escape(name[0] || '')}" placeholder="First name"><p class="field-error">First name is required.</p></div>
+                    <div class="field"><label class="field-label" for="co-last">Last name</label><input class="input" id="co-last" name="lastName" autocomplete="family-name" value="${A.escape(name.slice(1).join(' ') || '')}" placeholder="Last name"><p class="field-error">Last name is required.</p></div>
                     <div class="field span-2"><label class="field-label" for="co-address1">Address</label><input class="input" id="co-address1" name="address1" autocomplete="address-line1" placeholder="Street address"><p class="field-error">Address is required.</p></div>
-                    <div class="field span-2"><label class="field-label" for="co-address2">Apartment, suite, etc. <span class="muted">(optional)</span></label><input class="input" id="co-address2" name="address2" autocomplete="address-line2"></div>
-                    <div class="field"><label class="field-label" for="co-city">City</label><input class="input" id="co-city" name="city" autocomplete="address-level2"><p class="field-error">City is required.</p></div>
-                    <div class="field"><label class="field-label" for="co-state">State / region</label><input class="input" id="co-state" name="state" autocomplete="address-level1"><p class="field-error">State or region is required.</p></div>
-                    <div class="field"><label class="field-label" for="co-zip">Postal code</label><input class="input" id="co-zip" name="zip" autocomplete="postal-code" inputmode="numeric"><p class="field-error">Enter a valid postal code.</p></div>
+                    <div class="field span-2"><label class="field-label" for="co-address2">Apartment, suite, etc. <span class="muted">(optional)</span></label><input class="input" id="co-address2" name="address2" autocomplete="address-line2" placeholder="Apartment, suite, etc. (optional)"></div>
+                    <div class="field"><label class="field-label" for="co-city">City</label><input class="input" id="co-city" name="city" autocomplete="address-level2" placeholder="City"><p class="field-error">City is required.</p></div>
+                    <div class="field"><label class="field-label" for="co-state">State / region</label><input class="input" id="co-state" name="state" autocomplete="address-level1" placeholder="State / region"><p class="field-error">State or region is required.</p></div>
+                    <div class="field"><label class="field-label" for="co-zip">Postal code</label><input class="input" id="co-zip" name="zip" autocomplete="postal-code" inputmode="numeric" placeholder="ZIP / postal code"><p class="field-error">Enter a valid postal code.</p></div>
                     <div class="field"><label class="field-label" for="co-country">Country</label><select class="select" id="co-country" name="country" autocomplete="country-name"><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Denmark</option><option>Germany</option><option>France</option><option>Japan</option><option>Australia</option></select></div>
-                    <div class="field span-2"><label class="field-label" for="co-phone">Phone <span class="muted">(optional, for delivery updates)</span></label><input class="input" id="co-phone" name="phone" type="tel" autocomplete="tel"></div>
+                    <div class="field span-2"><label class="field-label" for="co-phone">Phone <span class="muted">(optional, for delivery updates)</span></label><input class="input" id="co-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 212 555 0148"></div>
                   </div>
                   <label class="check" style="margin-top:16px"><input type="checkbox" checked data-billing-same><span class="check-box">${A.icon('check')}</span> Billing address is the same as shipping</label>
                   <div class="hide" data-billing-fields style="margin-top:18px">
                     <h3 class="form-section-title" style="margin-bottom:12px">Billing address</h3>
                     <div class="form-grid">
-                      <div class="field span-2"><label class="field-label" for="bill-address1">Address</label><input class="input" id="bill-address1" name="billingAddress1"><p class="field-error">Billing address is required.</p></div>
-                      <div class="field"><label class="field-label" for="bill-city">City</label><input class="input" id="bill-city" name="billingCity"><p class="field-error">City is required.</p></div>
-                      <div class="field"><label class="field-label" for="bill-zip">Postal code</label><input class="input" id="bill-zip" name="billingZip"><p class="field-error">Postal code is required.</p></div>
+                      <div class="field span-2"><label class="field-label" for="bill-address1">Address</label><input class="input" id="bill-address1" name="billingAddress1" placeholder="Billing street address"><p class="field-error">Billing address is required.</p></div>
+                      <div class="field"><label class="field-label" for="bill-city">City</label><input class="input" id="bill-city" name="billingCity" placeholder="Billing city"><p class="field-error">City is required.</p></div>
+                      <div class="field"><label class="field-label" for="bill-zip">Postal code</label><input class="input" id="bill-zip" name="billingZip" placeholder="Billing postal code"><p class="field-error">Postal code is required.</p></div>
                     </div>
                   </div>
                   <div class="checkout-actions">
@@ -148,7 +148,7 @@
                     </div>
                     <div class="form-grid">
                       <div class="field span-2"><label class="field-label" for="card-number">Card number</label><input class="input" id="card-number" name="cardNumber" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242" maxlength="19"><p class="field-error">Enter a valid card number.</p></div>
-                      <div class="field span-2"><label class="field-label" for="card-name">Name on card</label><input class="input" id="card-name" name="cardName" autocomplete="cc-name"><p class="field-error">Name on card is required.</p></div>
+                      <div class="field span-2"><label class="field-label" for="card-name">Name on card</label><input class="input" id="card-name" name="cardName" autocomplete="cc-name" placeholder="Name as printed on card"><p class="field-error">Name on card is required.</p></div>
                       <div class="field"><label class="field-label" for="card-exp">Expiry</label><input class="input" id="card-exp" name="cardExpiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5"><p class="field-error">Enter a valid future expiry date.</p></div>
                       <div class="field"><label class="field-label" for="card-cvc">CVC</label><input class="input" id="card-cvc" name="cardCvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4"><p class="field-error">Enter the 3–4 digit security code.</p></div>
                     </div>

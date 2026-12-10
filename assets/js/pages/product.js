@@ -343,9 +343,9 @@
               <h3 class="account-card-title" style="margin-bottom:14px">Share your notes</h3>
               <form data-review-form novalidate>
                 <div class="form-grid">
-                  <div class="field"><label class="field-label" for="review-name">Name</label><input class="input" id="review-name" name="name" autocomplete="name"><p class="field-error">Please add your name.</p></div>
+                  <div class="field"><label class="field-label" for="review-name">Name</label><input class="input" id="review-name" name="name" autocomplete="name" placeholder="Your full name"><p class="field-error">Please add your name.</p></div>
                   <div class="field"><label class="field-label" for="review-rating">Rating</label><select class="select" id="review-rating" name="rating"><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></div>
-                  <div class="field span-2"><label class="field-label" for="review-title">Title</label><input class="input" id="review-title" name="title" maxlength="80"><p class="field-error">Give your review a short title.</p></div>
+                  <div class="field span-2"><label class="field-label" for="review-title">Title</label><input class="input" id="review-title" name="title" maxlength="80" placeholder="A short title"><p class="field-error">Give your review a short title.</p></div>
                   <div class="field span-2"><label class="field-label" for="review-body">Your review</label><textarea class="textarea" id="review-body" name="body" placeholder="What should another shopper know?"></textarea><p class="field-error">Please write at least 20 characters.</p></div>
                 </div>
                 <div class="row gap-3" style="margin-top:14px"><button class="btn btn--primary btn--sm" type="submit">Publish review</button><button class="btn btn--ghost btn--sm" type="button" data-cancel-review>Cancel</button></div>
